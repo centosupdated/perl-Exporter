@@ -8,7 +8,7 @@
 %global base_version 5.70
 Name:           perl-Exporter
 Version:        5.72
-Release:        1000%{?dist}
+Release:        1001%{?dist}
 Summary:        Implements default import method for modules
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -64,6 +64,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 5.72-1001
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Aug 23 2018 Petr Pisar <ppisar@redhat.com> - 5.72-1000
 - Increase release not to clash with perl-bootstrap:5.24 subpackages
   (bug #1620192)
